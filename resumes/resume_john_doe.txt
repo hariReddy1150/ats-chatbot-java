@@ -1,0 +1,23 @@
+John Doe
+john.doe@email.com
++1-555-201-3344
+
+Summary:
+Backend developer with 4 years of experience building web services in Python
+and Flask. Comfortable designing REST APIs and working with relational
+databases. Experienced with Git-based workflows and containerized deployments.
+
+Skills:
+Python, Flask, Django, MySQL, PostgreSQL, REST API design, Git, Docker, AWS,
+CI/CD, problem solving, communication
+
+Experience:
+Backend Engineer, Nimbus Systems (2022-Present)
+- Built and maintained Flask microservices serving REST APIs to mobile clients
+- Designed MySQL schemas for a multi-tenant SaaS product
+- Set up Docker containers and deployed services to AWS
+- Collaborated with frontend team using Git and pull request reviews
+
+Software Engineer, Loop Software (2020-2022)
+- Developed internal tools in Python
+- Wrote unit tests and participated in CI/CD pipeline setup

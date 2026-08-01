@@ -1,0 +1,22 @@
+Alex Kim
+alex.kim@email.com
++1-555-118-9922
+
+Summary:
+Frontend developer with 3 years of experience building responsive web
+interfaces using React and modern CSS. Some familiarity with Node.js for
+build tooling.
+
+Skills:
+JavaScript, TypeScript, React, HTML, CSS, Tailwind, Node.js, Git, Figma,
+communication, teamwork
+
+Experience:
+Frontend Developer, PixelCraft Studio (2022-Present)
+- Built responsive UIs in React and TypeScript
+- Collaborated with designers using Figma
+- Used Git for version control and code reviews
+
+UI Developer, WebNest (2021-2022)
+- Implemented marketing pages with HTML, CSS, and Tailwind
+- Used Node.js for local build tooling

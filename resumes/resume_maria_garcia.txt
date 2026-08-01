@@ -1,0 +1,23 @@
+Maria Garcia
+maria.garcia@email.com
++1-555-663-2210
+
+Summary:
+Data analyst with 3 years of experience turning SQL queries into actionable
+dashboards. Strong background in Python, pandas, and data visualization
+using Power BI and Tableau. Comfortable with Excel for ad-hoc reporting.
+
+Skills:
+SQL, Python, pandas, numpy, Power BI, Tableau, Excel, data analysis,
+statistics, communication, problem solving
+
+Experience:
+Data Analyst, Northstar Retail (2022-Present)
+- Wrote complex SQL queries against a multi-terabyte sales database
+- Built Power BI dashboards used by the executive team weekly
+- Used Python and pandas for cohort analysis and churn modeling
+- Created ad-hoc Excel reports for the marketing team
+
+Junior Analyst, Clearview Analytics (2021-2022)
+- Built Tableau dashboards for client reporting
+- Performed statistical analysis on customer survey data

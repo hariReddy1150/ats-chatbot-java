@@ -1,0 +1,23 @@
+Priya Sharma
+priya.sharma@email.com
++1-555-402-7788
+
+Summary:
+Backend developer experienced primarily in Java and Spring Boot, with some
+exposure to Python scripting and REST API development. Comfortable with
+Git and basic Docker usage.
+
+Skills:
+Java, Spring Boot, Python, REST API, MySQL, Git, Docker, Hibernate,
+communication, agile
+
+Experience:
+Software Engineer, BrightPath Technologies (2021-Present)
+- Built REST APIs using Spring Boot and Hibernate backed by MySQL
+- Wrote Python scripts for internal data migration tasks
+- Used Git for version control across a team of 6 engineers
+- Deployed services using Docker in a staging environment
+
+Junior Developer, CodeWorks (2019-2021)
+- Maintained legacy Java applications
+- Participated in agile ceremonies and sprint planning
